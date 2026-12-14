@@ -3,8 +3,9 @@ Design files for Landlord Mapper, an [Open Austin](https://www.open-austin.org/)
 
 | Repository | Contents |
 | --- | --- |
-| [open-austin/landlord-mapper](https://github.com/open-austin/landlord-mapper) | Data pipeline |
-| [open-austin/landlord-mapper-frontend](https://github.com/open-austin/landlord-mapper-frontend) | Web frontend |
+| [open-austin/Texas-LandlordMapper](https://github.com/open-austin/Texas-LandlordMapper) | Data pipeline (proposed rename: `Texas-LandlordMapper-data-pipeline`) |
+| [open-austin/Texas-LandlordMapper-backend](https://github.com/open-austin/Texas-LandlordMapper-backend) | Express API & Cloud SQL schema (provisional extraction) |
+| [open-austin/Texas-LandlordMapper-frontend](https://github.com/open-austin/Texas-LandlordMapper-frontend) | Web frontend |
 
 ## What's here
 - [Wireframes on Penpot](https://design.penpot.app/#/workspace?team-id=10eaca95-0233-815b-8008-d848112247e7&file-id=10eaca95-0233-815b-8008-d84ed886c1ba&page-id=10eaca95-0233-815b-8008-d84ed886c1bb) is the live, editable design file in the LandlordMapper Penpot team; access follows that team's membership. Work in progress lives on its **Workshop** page and finished boards move to **Showroom**.
