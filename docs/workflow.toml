@@ -22,6 +22,9 @@ upstream_branch = "main"
 mode = "shared"
 
 # Optional collaboration selection. Local use needs no forge, platform tooling or credentials.
+[workflows]
+setup-project-workflows = "docs/workflows/github-project.md"
+
 [coordination]
 mode = "local"
 repository = ""
